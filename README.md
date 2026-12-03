@@ -20,7 +20,7 @@ This is greatly appreciated for any and all mods, not just ours!
 
 Logo made by Benost52 on Youtube and Twitch.
 
-- SMG: Before the Sequel Team
+-- SMG: Before the Sequel Team
 
 ### Team Members
 - Linkmaster2031 (Main Project Director, Level Editor, Story Writter)
