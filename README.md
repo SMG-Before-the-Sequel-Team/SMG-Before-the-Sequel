@@ -18,7 +18,7 @@ If you get stuck in a stage, check the Wiki tab and look at the star you are stu
 If you want to stream or make videos about the mod, please leave a download link for it! 
 This is greatly appreciated for any and all mods, not just ours!
 
-Logo made by Benost52 on Youtube and Twitch.
+Logo made by BenOst52 on Youtube and Twitch.
 
 -- SMG: Before the Sequel Team
 
