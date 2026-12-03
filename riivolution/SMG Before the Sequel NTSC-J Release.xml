@@ -6,15 +6,14 @@
 		<section name="SMG Before the Sequel">
 			<option name="Play?">
 				<choice name="Yes">
-					<patch id="SMGBFS" />
+					<patch id="SMGBTS" />
 				</choice>
 			</option>
 		</section>
 	</options>
-	<patch id="SMGBFS" root="/SMG Before the Sequel (Release)">
+	<patch id="SMGBTS" root="/SMG Before the Sequel (Release)">
 		<!-- Important! GLE Savegames are NOT compatible with vanilla SMG2 -->
 		<savegame external="SaveGame" clone="false" />
-
 		<folder external="AudioRes" disc="/AudioRes" create="true" />
 		<folder external="CustomCode" disc="/CustomCode" create="true"/>
 		<folder external="LayoutData" disc="/LayoutData" create="true" />
